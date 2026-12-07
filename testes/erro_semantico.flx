@@ -1,0 +1,5 @@
+# Teste de Erro Semantico: sintaticamente valido, mas usa variavel nao declarada
+var a;
+a = 10;
+b = a + 5;
+mostrar b;

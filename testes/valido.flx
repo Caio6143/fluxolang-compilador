@@ -1,0 +1,14 @@
+# Exemplo valido da linguagem FluxoLang
+var base;
+var altura;
+var area;
+
+base = 10;      # Atribuicao simples
+altura = 5 + 3 * 2; # Testa precedencia de operadores (5 + 6 = 11)
+area = (base * altura) / 2;
+
+mostrar area;   # Deve exibir 55
+
+se (area > 40) entao
+    mostrar 100; # Deve exibir 100 pois 55 > 40
+fim;

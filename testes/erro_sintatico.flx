@@ -1,0 +1,4 @@
+# Teste de Erro Sintatico: falta ponto e virgula apos atribuicao
+var x;
+x = 20
+mostrar x;

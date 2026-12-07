@@ -1,0 +1,4 @@
+# Teste de Erro Lexico: uso do caractere invalido '@'
+var taxa;
+taxa = 15 @ 2;
+mostrar taxa;
