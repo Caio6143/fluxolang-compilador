@@ -83,3 +83,11 @@ gcc -Wall -Wextra -o fluxolang main.c
 ## 6. Apresentacao em Video (Microsoft Teams)
 
 * **Link da Gravacao (com transcricao ativada):** `[INSERIR LINK DO TEAMS AQUI]`
+
+---
+
+## Vídeo de Demonstração
+
+Assista à apresentação completa e execução prática do interpretador FluxoLang (análise léxica, sintática, semântica e testes de erro):
+
+* [Acessar Apresentação no OneDrive (com transcrição)](COLE_AQUI_O_LINK_DO_ONEDRIVE)
