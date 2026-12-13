@@ -82,20 +82,4 @@ gcc -Wall -Wextra -o fluxolang main.c
 
 ## 6. Apresentacao em Video (Microsoft Teams)
 
-* **Link da Gravacao (com transcricao ativada):** `[INSERIR LINK DO TEAMS AQUI]`
-
----
-
-## Vídeo de Demonstração
-
-Assista à apresentação completa e execução prática do interpretador FluxoLang (análise léxica, sintática, semântica e testes de erro):
-
-* [Acessar Apresentação no OneDrive (com transcrição)](COLE_AQUI_O_LINK_DO_ONEDRIVE)
-
----
-
-## Vídeo de Demonstração
-
-Assista à apresentação completa e execução prática do interpretador FluxoLang (análise léxica, sintática, semântica e testes de erro):
-
-* [Acessar Apresentação no OneDrive (com transcrição)](https://pucdegoias-my.sharepoint.com/personal/20232002800861_pucgo_edu_br/_layouts/15/stream.aspx?id=%2Fpersonal%2F20232002800861%5Fpucgo%5Fedu%5Fbr%2FDocuments%2FFluxoLang%5FApresentacao%5FFinal%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9acfac83%2D65cd%2D4ecb%2D9949%2D7b9573bdbdef)
+* **Link da Gravacao (com transcricao ativada):** [Acessar Apresentacao no OneDrive (com transcricao)](https://pucdegoias-my.sharepoint.com/personal/20232002800861_pucgo_edu_br/_layouts/15/stream.aspx?id=%2Fpersonal%2F20232002800861%5Fpucgo%5Fedu%5Fbr%2FDocuments%2FFluxoLang%5FApresentacao%5FFinal%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9acfac83%2D65cd%2D4ecb%2D9949%2D7b9573bdbdef)
